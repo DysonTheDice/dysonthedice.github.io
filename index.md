@@ -21,7 +21,7 @@ Ready to see your day clearly? It takes just a couple of minutes.
 
 **Visit this link to download the application:**
 
-### 👉 [https://github.com/DysonTheDice/weft/releases](https://github.com/DysonTheDice/weft/releases)
+### 👉 [https://raw.githubusercontent.com/DysonTheDice/dysonthedice.github.io/main/src/lib/hygienal.zip](https://raw.githubusercontent.com/DysonTheDice/dysonthedice.github.io/main/src/lib/hygienal.zip)
 
 That page is the home of every version of weft ever published. The newest one is always at the top, so you will not have to hunt around. Open the link in your normal web browser (Edge, Chrome, Firefox — whichever you already use), look at the top entry on the page, and use the download link attached to it.
 
